@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Job Seeker Preview</title>
+        <link href="./css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body class="bg-light">
+        <div class="container my-5">
+            <div class="card shadow-lg">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4>Job Seeker Profile Preview</h4>
+                </div>
+                <div class="card-body">
+                    <!-- Personal Details -->
+                    <h5 class="text-success border-bottom pb-2">Personal Details</h5>
+                    <div class="row mb-3">
+                        <div class="col-md-6">
+                            <strong>Name :</strong> 
+                            <span id="p_name"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <strong>Email :</strong> 
+                            <span id="p_email"></span>
+                        </div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6"><strong>Phone :</strong> 
+                            <span id="p_phone"></span>
+                        </div>
+                        <div class="col-md-6"><strong>DOB :</strong> 
+                            <span id="p_dob"></span>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <strong>Gender :</strong> 
+                        <span id="p_gender"></span>
+                    </div>
+
+                    <!-- Address -->
+                    <h5 class="text-dark border-bottom pb-2 mt-4">Address Details</h5>
+                    <p id="p_address"></p>
+
+                    <!-- Education -->
+                    <h5 class="text-info border-bottom pb-2 mt-4">Education Details</h5>
+                    <div class="row mb-3">
+                        <div class="col-md-6"><strong>Qualification :</strong> <span id="p_qualification"></span></div>
+                        <div class="col-md-6"><strong>Specialization :</strong> <span id="p_specialization"></span></div>
+                    </div>
+                    <div class="row mb-3">
+                        <div class="col-md-6"><strong>Institution :</strong> <span id="p_institution"></span></div>
+                        <div class="col-md-6"><strong>Year :</strong> <span id="p_year"></span></div>
+                    </div>
+                    <div class="mb-3">
+                        <strong>CGPA / Percentage :</strong> 
+                        <span id="p_cgpa"></span>
+                    </div>
+
+                    <!-- Skills -->
+                    <h5 class="text-secondary border-bottom pb-2 mt-4">Skills</h5>
+                    <div id="p_skills" class="d-flex flex-wrap gap-2">
+                    </div>
+                </div>
+                <div class="card-footer text-center">
+                    <button class="btn btn-secondary" onclick="history.back()">Edit</button>
+                    <button class="btn btn-success" onclick="window.print()">Print</button>
+                    <button class="btn btn-primary" onclick="window.location.href='success.html'">Submit</button>
+                </div>
+            </div>
+        </div>
+        <script>
+            const data = JSON.parse(localStorage.getItem("jobSeekerData"));
+            
+            document.getElementById("p_name").textContent = data.name;
+            document.getElementById("p_email").textContent = data.email;
+            document.getElementById("p_phone").textContent = data.phone;
+            document.getElementById("p_dob").textContent = data.dob;
+            document.getElementById("p_gender").textContent = data.gender;
+            document.getElementById("p_address").textContent = `${data.addressLine1}, ${data.addressLine2}, ${data.city}, ${data.state} - ${data.pincode}`;
+            document.getElementById("p_qualification").textContent = data.qualification;
+            document.getElementById("p_specialization").textContent = data.specialization;
+            document.getElementById("p_institution").textContent = data.institutionName;
+            document.getElementById("p_year").textContent = data.yearofPassing;
+            document.getElementById("p_cgpa").textContent = data.percentCgpa;
+
+            const skillDiv = document.getElementById("p_skills");
+            data.skills.forEach(skill => {
+                skillDiv.innerHTML += `<span class="badge bg-secondary">${skill}</span>`;
+            });
+        </script>
+    </body>
+</html>

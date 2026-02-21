@@ -1,0 +1,9 @@
+ body {
+    background: url("../images/JobImage.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+.page-overlay {
+    background: rgba(248, 247, 247, 0.92);
+}
+

@@ -1,0 +1,199 @@
+<html>
+    <head>
+        <link href="./css/bootstrap.min.css" rel="stylesheet">
+        <link href="./css/style.css" rel="stylesheet">
+        <script src="./js/bootstrap.bundle.min.js"></script>
+    </head>
+    <body class="bg-light">
+        <div class="page-overlay py-2">
+            <div class="container w-50">
+                <h2 class="text-center my-2">Job Seekers Information</h2>
+                <form id="jobForm">
+                    <!-- Personal Info -->
+                    <div class="card mb-6">
+                        <div class="card-header bg-success text-white h5">
+                            Personal Details
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="h5">Name :</label>
+                                <input type="text" class="form-control" id="name" placeholder="Enter Your Name" name="name">
+                                <span class="error"></span>
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Email :</label>
+                                <input type="text" class="form-control" id="email" placeholder="Enter Your Email" name="email">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Phone Number :</label>
+                                <input type="text" class="form-control" id="phoneNumber" placeholder="Enter Phone Number" name="phoneNumber"  maxlength="10">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Date of Birth :</label>
+                                <input type="date" class="form-control" id="dob" placeholder="select your DOB" name="dob">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Gender :</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" id="male" value="Male">
+                                    <label class="form-check-label">
+                                        Male
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" value="Female" id="female">
+                                    <label class="form-check-label">
+                                        Female
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="gender" value="Transgender" id="transgender">
+                                    <label class="form-check-label">
+                                        Transgender
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <!-- Address Info -->
+                    <div class="card mb-6">
+                        <div class="card-header bg-dark text-white fw-semibold h5">
+                            Address Details
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="h5">Address Line 1 :</label>
+                                <input type="text" class="form-control" id="addressLine1" placeholder="Address Line 1" name="addressLine1">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Address Line 2 :</label>
+                                <input type="text" class="form-control" id="addressLine2" placeholder="Address Line 2" name="addressLine2">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">City :</label>
+                                <input type="text" class="form-control" id="city" placeholder="City" name="city">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">State :</label>
+                                <input type="text" class="form-control" id="state" placeholder="State" name="state">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Pincode :</label>
+                                <input type="text" class="form-control" id="pincode" placeholder="Pincode" name="pincode">
+                            </div>
+                        </div>
+                    </div>
+    
+                    <!-- Education Info -->
+                     <div class="card mb-6">
+                        <div class="card-header bg-info text-white fw-semibold h5">
+                            Education Details
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="h5">Highest Qualification :</label>
+                                <select class="form-select" id="qualification" placeholder="Select">
+                                    <option value="" selected>Select Your Qualification</option>
+                                    <option value="B.E">B.E</option>
+                                    <option value="B.sc">B.sc</option>
+                                    <option value="B.Tech">B.Tech</option>
+                                    <option value="MBA">MBA</option>
+                                    <option value="MCA">MCA</option>
+                                </select>
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Specialization :</label>
+                                <input type="text" class="form-control" id="specialization" placeholder="Specialization" name="specialization">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Institution Name :</label>
+                                <input type="text" class="form-control" id="institutionName" placeholder="Institution Name" name="institutionName">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Year of Passing :</label>
+                                <input type="text" class="form-control" id="yearofPassing" placeholder="Year of Passing" name="yearofPassing">
+                            </div>
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Percentage / CGPA :</label>
+                                <input type="text" class="form-control" id="percentCgpa" placeholder="Percentage / CGPA" name="percentCgpa">
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <!-- Professional Info -->
+                    <div class="card mb-4">
+                        <div class="card-header bg-secondary text-white fw-semibold h5">
+                            Professional Details
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <label class="h5">Experience :</label>
+                                <select class="form-select" id="experience">
+                                    <option value="">Select Your Experience</option>
+                                    <option value="Fresher">Fresher</option>
+                                    <option value="1-3 Years">1-3 Years</option>
+                                    <option value="3-5 Years">3-5 Years</option>
+                                    <option value="5+ Years">5+ Years</option>
+                                </select>
+                            </div>
+        
+                            <!-- Skills -->
+                            <div class="mb-3 mt-3">
+                                <label class="h5">Skills :</label>
+                                <div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="html" value="HTML" name="skills">
+                                        <label class="form-check-label">HTML</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="css" value="CSS" name="skills">
+                                        <label class="form-check-label">CSS</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="javascript" value="Javascript" name="skills">
+                                        <label class="form-check-label">Javascript</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="React" value="React" name="skills">
+                                        <label class="form-check-label">React</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="Node" value="Node" name="skills">
+                                        <label class="form-check-label">Node</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="coldfusion" value="Coldfusion" name="skills">
+                                        <label class="form-check-label">Coldfusion</label>
+                                    </div>
+                                    <div class="form-check form-check-inline">
+                                        <input class="form-check-input" type="checkbox" id="python" value="Python" name="skills">
+                                        <label class="form-check-label">Python</label>
+                                    </div>
+                                    <div class="form-check form-check-inline mt-2">
+                                        <input class="form-check-input" type="checkbox" id="sql" value="MSSQL" name="skills">
+                                        <label class="form-check-label">MSSQL</label>
+                                    </div>
+                                    <div class="form-check form-check-inline mt-2">
+                                        <input class="form-check-input" type="checkbox" id="java" value="Java" name="skills">
+                                        <label class="form-check-label">Java</label>
+                                    </div>
+                                    <div class="form-check form-check-inline mt-2">
+                                        <input class="form-check-input" type="checkbox" id="asp.net" value="Asp.net" name="skills">
+                                        <label class="form-check-label">Asp.net</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    <div class="mb-3 mt-3 text-center">
+                        <input type="submit" class="btn btn-primary" value="Preview">
+                        <input type="reset" class="btn btn-danger" value="Clear">
+                    </div>
+                </form>
+            </div>
+        </div>
+        <script src="./js/script.js"></script>
+    </body>
+</html>
